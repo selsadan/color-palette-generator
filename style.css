@@ -1,0 +1,126 @@
+/* 
+=========================
+BASIC RESETS
+=========================
+*/
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #83a8df, #c3cfe2);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 800px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+h1 {
+    text-align: center;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    color: #333;
+}
+
+h1::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    border-radius: 2px;
+    transform: translateX(-50%);
+    width: 50%;
+    height: 3px;
+    background-color: #667eea;
+    left: 50%;
+}
+
+#generate-btn {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    color: white;
+    margin-bottom: 15px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+#generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(102, 126, 234, 0.3);
+}
+
+#generate-btn:active {
+    transform: translateY(0)
+}
+
+.palette-container {
+    display: grid;
+    grid-gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.color-box {
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.color-box:hover {
+    transform: translateY(-5px);
+}
+
+.color {
+    height: 120px;
+    cursor: pointer;
+}
+
+.color-info {
+    padding: 0.7rem;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.hex-value {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: black;
+}
+
+.copy-btn {
+    cursor: pointer;
+    color: #64748b;
+    transition: color 0.2px;
+}
+
+.copy-btn:hover {
+    color: #667eea;
+}
+
+@media (max-width: 768px) {
+    .palette-container {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
